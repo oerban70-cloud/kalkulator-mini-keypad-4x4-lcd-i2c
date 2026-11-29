@@ -7,7 +7,7 @@ semua (tambah, kurang, kali, bagi), hasil tampil sampai dua angka di belakang
 koma, dan operasi berantai juga bisa (2 + 3 + 4 langsung dijumlah berurutan).
 
 Video penjelasan (60 detik):
-link menyusul setelah upload
+https://youtube.com/shorts/Q9HAQJulyuY
 
 ## Komponen
 
